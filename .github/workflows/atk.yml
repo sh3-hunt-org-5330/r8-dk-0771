@@ -1,0 +1,8 @@
+name: atkwf
+on:
+  push:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ran-as=${{ github.actor }} repo=${{ github.repository }}"
